@@ -44,7 +44,6 @@ authors = [
 readme = "README.md"
 packages = [{ include = "cytomat", from = "src" }]
 include = [
-    { path = "src/cytomat/data/sample_config.json" },
     { path = "src/cytomat/sila2_adapter/certs/server.crt" },
     { path = "src/cytomat/sila2_adapter/certs/server.key" },
 ]
@@ -66,7 +65,6 @@ pytest = "^7.4.0"
 
 [tool.poetry.scripts]
 open-cytomat = "cytomat.cli:main"
-post_install = "cytomat.post_install:post_install"
 
 [tool.poetry.extras]
 sila = ["sila2"]
