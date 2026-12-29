@@ -1,4 +1,4 @@
-#!/bin/bashpy --version
+#!/bin/bash
 
 set -ex
 

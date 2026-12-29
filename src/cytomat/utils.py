@@ -1,9 +1,7 @@
-import json
 from contextlib import contextmanager
 from enum import IntEnum
 from threading import Lock
 from typing import Dict, Iterator, Tuple, Type, TypeVar
-
 
 GenericIntEnum = TypeVar("GenericIntEnum", bound=IntEnum)
 
