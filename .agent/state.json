@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "generated_at": "2027-01-02T15:16:38+00:00",
+  "bundle_status": "scaffolded",
+  "repo": {
+    "name": "open-cytomat",
+    "branch": "main",
+    "head_commit": "a6f778a30e4225216f7cec88f8ffaab041d00355",
+    "head_subject": "Merge pull request #11 from df-bio/martin/sync/upstream-merge",
+    "remote": "https://github.com/smartlab-network/open-cytomat",
+    "visibility": "public",
+    "fork": false
+  },
+  "upstream": null,
+  "conventions": {
+    "standard": "https://github.com/smartlab-network/smartlab-network.github.io/wiki/Repository-Standard",
+    "agent_bundle": "https://github.com/smartlab-network/smartlab-network.github.io/wiki/Agent-Context-Workflow"
+  },
+  "role": {
+    "inferred": "layer 1 — Python driver",
+    "basis": "serial/API wrapper for one instrument"
+  },
+  "layout": {
+    "manifests": [
+      "pyproject.toml"
+    ],
+    "top_level_directories": [
+      "src",
+      "tests",
+      "docs"
+    ]
+  },
+  "active_task": "TODO: one sentence — what is being worked on right now",
+  "open_blockers": [
+    "TODO: list real blockers, or remove this entry if there are none"
+  ],
+  "last_verified_command": null
+}
